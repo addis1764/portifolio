@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Creative developer portfolio — projects, skills, and contact." />
+  <title>Addisu Argiso — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">AR<span class="logo-dot">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            Addisu <span class="gradient-text">Argiso</span>
+          </h1>
+          <p class="hero-role">
+            <span id="typedText"></span><span class="typed-cursor">|</span>
+          </p>
+          <p class="hero-desc">
+            I craft responsive, performant web experiences with clean code and thoughtful design.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="5">0</span><span>+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="40">0</span><span>+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="30">0</span><span>+</span>
+              <span class="stat-label">Clients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="avatar-ring">
+            <div class="avatar">
+              <span>AR</span>
+            </div>
+          </div>
+          <div class="floating-card card-1">
+            <span class="card-icon">⚡</span>
+            <span>Fast &amp; Responsive</span>
+          </div>
+          <div class="floating-card card-2">
+            <span class="card-icon">🎨</span>
+            <span>UI/UX Focus</span>
+          </div>
+          <div class="floating-card card-3">
+            <span class="card-icon">🚀</span>
+            <span>Ship Ready</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Building digital products that <span class="gradient-text">matter</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a full-stack developer passionate about turning ideas into elegant, user-centered applications.
+              With a background in design and engineering, I bridge the gap between aesthetics and functionality.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new frameworks, contributing to open source,
+              or sharing knowledge through blog posts and workshops.
+            </p>
+            <a href="#" class="btn btn-primary">Download CV</a>
+          </div>
+
+          <div class="about-cards reveal delay-1">
+            <div class="info-card">
+              <h3>Dire Dawa, Ethiopia</h3>
+              <p>Dire Dawa, Ethiopia</p>
+            </div>
+            <div class="info-card">
+              <h3>Experience</h3>
+              <p>1+ Years</p>
+            </div>
+            <div class="info-card">
+              <h3>Availability</h3>
+              <p class="status-open">Open to work</p>
+            </div>
+            <div class="info-card">
+              <h3>Languages</h3>
+              <p>English, Amharic</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technologies I <span class="gradient-text">work with</span></h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-card" data-skill="95">
+            <div class="skill-icon">⚛️</div>
+            <h3>React / Next.js</h3>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="90">
+            <div class="skill-icon">🟢</div>
+            <h3>Python</h3>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="88">
+            <div class="skill-icon">🎨</div>
+            <h3>Laravel</h3>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="85">
+            <div class="skill-icon">🐍</div>
+            <h3>React Native</h3>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="82">
+            <div class="skill-icon">🗄️</div>
+            <h3>MySQL</h3>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="80">
+            <div class="skill-icon">☁️</div>
+            <h3>Mern Stack</h3>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Portfolio -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured <span class="gradient-text">projects</span></h2>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Apps</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-image" style="--hue: 220">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">↗</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web App</span>
+              <h3>E-Commerce Platform</h3>
+              <p>Full-stack online store with cart, payments, and admin dashboard.</p>
+              <div class="project-tech">
+                <span>React</span><span>Node</span><span>Stripe</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1" data-category="mobile">
+            <div class="project-image" style="--hue: 160">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">↗</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Mobile</span>
+              <h3>FitTrack App</h3>
+              <p>Cross-platform fitness tracker with real-time sync and analytics.</p>
+              <div class="project-tech">
+                <span>React Native</span><span>Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2" data-category="design">
+            <div class="project-image" style="--hue: 280">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">↗</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Design</span>
+              <h3>Brand Identity — Nova</h3>
+              <p>Complete brand system including logo, typography, and design tokens.</p>
+              <div class="project-tech">
+                <span>Figma</span><span>Illustrator</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-image" style="--hue: 30">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">↗</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web App</span>
+              <h3>TaskFlow Dashboard</h3>
+              <p>Project management tool with kanban boards and team collaboration.</p>
+              <div class="project-tech">
+                <span>Next.js</span><span>Prisma</span><span>PostgreSQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1" data-category="web">
+            <div class="project-image" style="--hue: 340">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">↗</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web App</span>
+              <h3>WeatherScope</h3>
+              <p>Beautiful weather app with forecasts, maps, and location alerts.</p>
+              <div class="project-tech">
+                <span>Vue</span><span>API</span><span>Chart.js</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2" data-category="mobile">
+            <div class="project-image" style="--hue: 200">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">↗</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Mobile</span>
+              <h3>RecipeBox</h3>
+              <p>Recipe discovery and meal planning app with offline support.</p>
+              <div class="project-tech">
+                <span>Flutter</span><span>SQLite</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-info">
+            <span class="section-tag">Contact</span>
+            <h2 class="section-title">Let's work <span class="gradient-text">together</span></h2>
+            <p>Have a project in mind or want to collaborate? Drop me a message — I'd love to hear from you.</p>
+
+            <div class="contact-details">
+              <a href="mailto:hello@addisuargiso.dev" class="contact-item">
+                <span class="contact-icon">✉️</span>
+                hello@addisuargiso.dev
+              </a>
+              <a href="tel:+14155551234" class="contact-item">
+                <span class="contact-icon">📞</span>
+                +251 911 123 456
+              </a>
+              <span class="contact-item">
+                <span class="contact-icon">📍</span>
+                  Dire Dawa, Ethiopia
+              </span>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com/addis1764" aria-label="GitHub">GH</a>
+              <a href="https://www.linkedin.com/in/addisu-argiso-178456353" aria-label="LinkedIn">IN</a>
+              <a href="#" aria-label="Twitter">TW</a>
+              <a href="#" aria-label="Dribbble">DR</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Addisu Argiso. Built with passion.</p>
+      <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
